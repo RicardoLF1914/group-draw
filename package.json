@@ -1,0 +1,9 @@
+{
+    "name": "group-draw",
+    "version": "1.0.0",
+    "description": "Web app to randomly split people into balanced groups",
+    "type": "module",
+    "scripts": {
+        "test": "node --test"
+    }
+}
